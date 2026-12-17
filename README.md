@@ -127,4 +127,8 @@ The bench reads a set of public sites through the real executable, from plain pa
 
 ## License
 
-MIT. The executable includes the [Moli](https://github.com/lexmount/moli) browser engine (MIT or Apache-2.0): see `NOTICE`.
+Source available. The executable includes the [Moli](https://github.com/lexmount/moli) browser engine (MIT or Apache-2.0): see `NOTICE`.
+
+## License and contributions
+
+New Soflution work is [source-available](LICENSE). You may read it, learn from it, run it and propose changes here. Reusing the covered code in another project or redistributing it requires permission. The [previous terms](LICENSE-MIT.txt) remain in effect for earlier material. Third-party rights are unchanged.

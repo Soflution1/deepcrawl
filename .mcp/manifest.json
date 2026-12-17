@@ -16,7 +16,7 @@
   },
   "homepage": "https://github.com/Soflutionltd/deepcrawl",
   "support": "https://github.com/Soflutionltd/deepcrawl/issues",
-  "license": "MIT",
+  "license": "LicenseRef-Soflution-1.1 AND MIT",
   "keywords": [
     "scraping",
     "crawler",
